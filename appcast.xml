@@ -3,6 +3,19 @@
     <channel>
         <title>Wobble</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Sun, 13 Dec 2026 20:10:25 +0700</pubDate>
+            <sparkle:version>512</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Wobble 1.1
+
+- Improved licence activation.
+]]></description>
+            <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.1.0/Wobble-1.1.0.dmg" length="13075846" type="application/octet-stream" sparkle:edSignature="1MOWCWzRa2t/kLkza1LL6TUEjbVnu+YB6k2sO9KqjRdzenjdJDUDDLd406x3FxBn3Htl9k2oYn3taQsncxOYDw=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Wed, 09 Dec 2026 15:23:24 +0700</pubDate>
             <sparkle:version>501</sparkle:version>
