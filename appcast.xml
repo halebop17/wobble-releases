@@ -3,6 +3,19 @@
     <channel>
         <title>Wobble</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Wed, 16 Dec 2026 21:58:28 +0700</pubDate>
+            <sparkle:version>516</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Wobble 1.1.2
+
+- Bug fixes release.
+]]></description>
+            <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.1.2/Wobble-1.1.2.dmg" length="13076189" type="application/octet-stream" sparkle:edSignature="Ttg2HjOQaOIqHSWcfztyFsOFw24+Y+Zyd2jMhU2veqieKfF/8jocArFLLguvRxYY/mM2LrW4YbxO099v+BbPBg=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Mon, 14 Dec 2026 11:02:07 +0700</pubDate>
             <sparkle:version>514</sparkle:version>
@@ -27,30 +40,6 @@
 - Improved licence activation.
 ]]></description>
             <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.1.0/Wobble-1.1.0.dmg" length="13075846" type="application/octet-stream" sparkle:edSignature="1MOWCWzRa2t/kLkza1LL6TUEjbVnu+YB6k2sO9KqjRdzenjdJDUDDLd406x3FxBn3Htl9k2oYn3taQsncxOYDw=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Wed, 09 Dec 2026 15:23:24 +0700</pubDate>
-            <sparkle:version>501</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Wobble 1.0
-
-The first release. Wobble is free to use; start a 30-day trial of every tool whenever you like, and a $9.99 licence keeps them unlocked on up to 5 Macs.
-
-- **Your whole sample library in one list.** Every sound in your folders, played the moment you select it, with its key and tempo.
-- **Ears** sorts sounds into categories and suggests tags, all on your Mac. **Sniff** finds sounds that sound alike; **Describe** searches by sound.
-- **The Map** shows your whole library as LED dots, grouped by how the sounds sound.
-- **Record** from a mic, an interface or any app on your Mac. **ROLLING** keeps the last 30 s to 2 minutes in the background; **GRAB** saves the last bars, cut on the beat.
-- **Sync, Key and Bed:** hear sounds at your project's tempo and in its key, over a backing loop or your own track. Loops drag out at that tempo too.
-- **Edit tools:** TRIM, CHAN, REV, STRETCH, FADE and VOL, with undo and A/B.
-- **CRUNCH, FILTER and DVERB:** the sound of classic samplers, their filters, and a digital reverb printed into the sound.
-- **KEYS, CHORDS and PADS:** play sounds on keys, build chord banks and drum kits. CHORDS starts with neo soul and bossa nova; more styles come in updates.
-- **SPLIT** pulls a song into vocals, drums, bass and the rest; **MELODY** turns a line into MIDI; **CYCLE** builds wavetables.
-- **Save for…** 25 machines and apps, from the Digitakt, MPC, OP-1 and SP-404MK2 to Ableton, Logic and Renoise.
-]]></description>
-            <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.0.0/Wobble-1.0.0.dmg" length="12955791" type="application/octet-stream" sparkle:edSignature="tyTXHdhZFoXbHj1q27AZw9YbDzRA8yjSQNnd0iPe7Iy8+yK98tOIZlCtK0kQRPinwR6EJ4bbt7wYfHvMV4EUBg=="/>
         </item>
     </channel>
 </rss>
