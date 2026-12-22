@@ -3,6 +3,23 @@
     <channel>
         <title>Wobble</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 22 Dec 2026 20:35:43 +0700</pubDate>
+            <sparkle:version>530</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Wobble 1.2.0
+
+- Words (macOS 26 with Apple Intelligence): turn plain words into Wobble settings with Apple's on-device model. Off until you turn it on in Settings ▸ Ears ▸ Words; nothing leaves your Mac.
+- Smart projects from a sentence: type "short dark kicks I added this month, no loops" in the WORDS line of the smart rules sheet.
+- Kits from a sentence: type "dusty boom bap kit" in the WORDS row on the PADS page to fill the free pads.
+- Search in your own words: searches that rule things out ("no hats"), aren't in English or run long are turned into Describe words.
+- Tidy Names: right-click sounds ▸ Tidy Names… cleans up messy file names; you see every new name before anything is renamed.
+]]></description>
+            <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.2.0/Wobble-1.2.0.dmg" length="13555275" type="application/octet-stream" sparkle:edSignature="le6HMjZSYq+jsxe7wheaEbqMTcaWJs3knD/GJQBfcKqIzX76g6w436fCMc9XzkHd0so0MapGFsfHhtXlpJJNDQ=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Fri, 18 Dec 2026 23:25:50 +0700</pubDate>
             <sparkle:version>520</sparkle:version>
@@ -28,19 +45,6 @@
 - Bug fixes release.
 ]]></description>
             <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.1.2/Wobble-1.1.2.dmg" length="13076189" type="application/octet-stream" sparkle:edSignature="Ttg2HjOQaOIqHSWcfztyFsOFw24+Y+Zyd2jMhU2veqieKfF/8jocArFLLguvRxYY/mM2LrW4YbxO099v+BbPBg=="/>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Mon, 14 Dec 2026 11:02:07 +0700</pubDate>
-            <sparkle:version>514</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Wobble 1.1.1
-
-- Buy now opens monokern.app.
-]]></description>
-            <enclosure url="https://github.com/halebop17/wobble-releases/releases/download/v1.1.1/Wobble-1.1.1.dmg" length="13075147" type="application/octet-stream" sparkle:edSignature="Ks4L75fUv2m/IvuTJ3H2UVpX2IRfoTiUpuGfP65PlU/AGQokZa05yOJDq+mKdWD+Uz7P8qRgJvgpkdI/UX9BDQ=="/>
         </item>
     </channel>
 </rss>
